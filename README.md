@@ -16,7 +16,7 @@ flowchart LR
 - [x] 0. Environment and git repository
 - [x] 1. Loading: `src/loading.py`
 - [x] 2. Chunking: `src/chunking.py`
-- [ ] 3. Embeddings: `src/embeddings.py`
+- [x] 3. Embeddings: `src/embeddings.py`
 - [ ] 4. Vector store: `src/vector_store.py`
 - [ ] 5. Retrieval: `src/retrieval.py`
 - [ ] 6. Generation: `src/generation.py`
