@@ -14,16 +14,15 @@ flowchart LR
 ## Roadmap
 
 - [ ] 0. Environment and git repository
-- [ ] 1. Loading: `src/loading.py`
-- [ ] 2. Preprocessing: `src/preprocessing.py`
-- [ ] 3. Chunking: `src/chunking.py`
-- [ ] 4. Embeddings: `src/embeddings.py`
-- [ ] 5. Vector store: `src/vector_store.py`
-- [ ] 6. Retrieval: `src/retrieval.py`
-- [ ] 7. Generation: `src/generation.py`
-- [ ] 8. Citations and refusal: `src/pipeline.py`
-- [ ] 9. Evaluation: `evaluate.py`
-- [ ] 10. Interface `app.py`, report, demo video
+- [x] 1. Loading: `src/loading.py`
+- [ ] 2. Chunking: `src/chunking.py`
+- [ ] 3. Embeddings: `src/embeddings.py`
+- [ ] 4. Vector store: `src/vector_store.py`
+- [ ] 5. Retrieval: `src/retrieval.py`
+- [ ] 6. Generation: `src/generation.py`
+- [ ] 7. Citations and refusal: `src/pipeline.py`
+- [ ] 8. Evaluation: `evaluate.py`
+- [ ] 9. Interface `app.py`, report, demo video
 
 ## Setup
 
