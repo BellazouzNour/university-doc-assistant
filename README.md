@@ -13,9 +13,9 @@ flowchart LR
 
 ## Roadmap
 
-- [ ] 0. Environment and git repository
+- [x] 0. Environment and git repository
 - [x] 1. Loading: `src/loading.py`
-- [ ] 2. Chunking: `src/chunking.py`
+- [x] 2. Chunking: `src/chunking.py`
 - [ ] 3. Embeddings: `src/embeddings.py`
 - [ ] 4. Vector store: `src/vector_store.py`
 - [ ] 5. Retrieval: `src/retrieval.py`
