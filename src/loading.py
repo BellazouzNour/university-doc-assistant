@@ -49,3 +49,19 @@ def load_documents(corpus_dir: str) -> list[Document]:
             metadata=metadata.get(name, {}),
         ))
     return documents
+
+
+def load_questions(corpus_dir: str) -> list[dict]:
+    """Read questions_test.csv, repairing rows wrapped in quotes."""
+    content = read_text(Path(corpus_dir) / "questions_test.csv")
+    rows = []
+    for line in content.splitlines():
+        line = line.rstrip(";")  # remove the trailing semicolon
+        if not line:
+            continue
+        fields = next(csv.reader([line]))
+        if len(fields) == 1:  # the whole row was quoted: parse it a second time
+            fields = next(csv.reader([fields[0]]))
+        rows.append(fields)
+    header, *data = rows
+    return [dict(zip(header, fields)) for fields in data]

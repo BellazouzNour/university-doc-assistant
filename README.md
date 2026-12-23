@@ -17,7 +17,7 @@ flowchart LR
 - [x] 1. Loading: `src/loading.py`
 - [x] 2. Chunking: `src/chunking.py`
 - [x] 3. Embeddings: `src/embeddings.py`
-- [ ] 4. Vector store: `src/vector_store.py`
+- [x] 4. Vector store: `src/vector_store.py`
 - [ ] 5. Retrieval: `src/retrieval.py`
 - [ ] 6. Generation: `src/generation.py`
 - [ ] 7. Citations and refusal: `src/pipeline.py`
