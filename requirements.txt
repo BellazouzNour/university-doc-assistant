@@ -1,2 +1,3 @@
 sentence-transformers
 chromadb>=1.5.9
+ollama
