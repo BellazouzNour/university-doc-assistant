@@ -1,5 +1,5 @@
 __pycache__/
-.venv/
+Vrag/
 .ipynb_checkpoints/
 chroma_db/
 .env
