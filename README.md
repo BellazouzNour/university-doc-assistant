@@ -1,36 +1,39 @@
-# Assistant documentaire - Université X
+# University Document Assistant
 
-Mini-projet de représentation de connaissance : répondre aux questions des étudiants
-uniquement à partir d'un corpus officiel, avec citation des sources et refus
-quand l'information est absente.
+Knowledge representation mini-project: answer students' questions using only an
+official corpus, cite the sources, and refuse when the information is missing.
 
-## Principe (RAG)
+## How it works (RAG)
+
 ```mermaid
 flowchart LR
-  A[Documents] --> B[Préparation et découpage] --> C[Embeddings] --> D[(Index)]
-  Q[Question] --> D --> L[LLM] --> R[Réponse + sources, ou refus]
+  A[Documents] --> B[Preprocessing and chunking] --> C[Embeddings] --> D[(Index)]
+  Q[Question] --> D --> L[LLM] --> R[Answer + sources, or refusal]
 ```
 
-## Avancement
-- [ ] 0. Environnement et dépôt git
-- [ ] 1. Chargement : `src/loading.py`
-- [ ] 2. Prétraitement : `src/preprocessing.py`
-- [ ] 3. Découpage : `src/chunking.py`
-- [ ] 4. Embeddings : `src/embeddings.py`
-- [ ] 5. Base vectorielle : `src/vector_store.py`
-- [ ] 6. Recherche : `src/retrieval.py`
-- [ ] 7. Génération : `src/generation.py`
-- [ ] 8. Citations et refus : `src/pipeline.py`
-- [ ] 9. Évaluation : `evaluate.py`
-- [ ] 10. Interface `app.py`, rapport, vidéo
+## Roadmap
 
-## Installation
+- [ ] 0. Environment and git repository
+- [ ] 1. Loading: `src/loading.py`
+- [ ] 2. Preprocessing: `src/preprocessing.py`
+- [ ] 3. Chunking: `src/chunking.py`
+- [ ] 4. Embeddings: `src/embeddings.py`
+- [ ] 5. Vector store: `src/vector_store.py`
+- [ ] 6. Retrieval: `src/retrieval.py`
+- [ ] 7. Generation: `src/generation.py`
+- [ ] 8. Citations and refusal: `src/pipeline.py`
+- [ ] 9. Evaluation: `evaluate.py`
+- [ ] 10. Interface `app.py`, report, demo video
+
+## Setup
+
 ```bash
-python -m venv .venv
-source .venv/bin/activate      # Windows : .venv\Scripts\activate
+python -m venv Vrag
+source Vrag/bin/activate      # Windows: Vrag\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## Organisation
-`data/` corpus, `src/` code, `notebooks/` essais, `tests/` tests,
-`docs/choix.md` justification des choix.
+## Layout
+
+`data/` corpus, `src/` code, `notebooks/` experiments, `tests/` tests,
+`docs/decisions.md` rationale for technical choices.
