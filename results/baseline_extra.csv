@@ -1,0 +1,19 @@
+﻿id;question;expected;answer;sources;retrieval_s;total_s;score
+N01;jai raté la date d'inscription je fais quoi ?;Déposer une demande de dérogation avant le 30 septembre (force majeure ou maladie ou changement de situation familiale);Vous pouvez déposer une demande de dérogation jusqu'au 30 septembre en cas de force majeure, de maladie ou de changement de situation familiale [3]. Au-delà du 15 septembre, aucune inscription ne peut être validée sans cette dérogation exceptionnelle accordée par la scolarité [2].;01_reglement_etudes.md - Article 1 — Inscription administrative | 02_inscriptions.md - Dérogation;0.03;44.2;1
+N02;Sur quelle plateforme s'inscrit-on ?;Progres;L'inscription se fait sur la plateforme Progres [1].;02_inscriptions.md - Inscription administrative;0.05;22.6;1
+N03;Pendant combien de jours puis-je garder un livre ?;21 jours;"Vous pouvez garder un livre pendant **21 jours**.
+
+Ceci est confirmé par le passage [1] qui indique que les étudiants peuvent emprunter des documents pour une durée de 21 jours.";07_bibliotheque.md - Emprunt;0.05;29.7;1
+N04;cmb de fois on peut renouveler un livre ?;Deux fois sauf si réservé;On peut renouveler un livre deux fois [1].;07_bibliotheque.md - Emprunt;0.05;21.8;0.5
+N05;Le sport est-il payant pour les étudiants ?;Non gratuit pour les inscrits;Non, le sport n'est pas payant pour les étudiants inscrits. L'accès aux installations sportives est gratuit [1].;08_vie_etudiante.md - Sport;0.06;25.4;1
+N06;Je n'arrive plus à me connecter à mon compte et sous combien de temps ce sera réglé ?;"Contacter le support ; 48 heures ouvrées";Le délai de rétablissement est de 48 heures ouvrées [1].;05_acces_numerique.md - Perte d'accès;0.06;23.1;0.5
+N07;Un mail de l'université me demande mon mot de passe est-ce normal ?;Non l'université ne le demande jamais;Non, ce n'est pas normal. L'université ne demande jamais de mot de passe [1].;09_reglement_numerique_securite.md - Phishing;0.06;23.9;1
+N08;Mon relevé de revenus date de 18 mois est-il accepté ?;Non il doit dater de moins de 12 mois;Non, votre relevé de revenus ne sera pas accepté car il doit dater de moins de 12 mois [1].;04_bourses.md - Justificatif de revenu;0.06;28.3;1
+N09;Quelles sont les conséquences du plagiat ?;"Note de zéro ; procédure disciplinaire possible en cas de récidive";Les conséquences du plagiat sont une note de zéro pour le travail plagié et, en cas de récidive, l'engagement d'une procédure disciplinaire [1].;01_reglement_etudes.md - Article 5 — Plagiat;0.05;26.9;1
+N10;Que dois-je faire si je remarque un incident de sécurité ?;Le signaler immédiatement au support informatique;Vous devez signaler immédiatement l'incident au support informatique [1].;09_reglement_numerique_securite.md - Incident;0.05;23.2;1
+N11;Le stage est-il rémunéré ?;Gratification minimale de 20 dinars par heure pour les stages de plus de deux mois;Oui, le stage est rémunéré. La gratification minimale est fixée à 20 dinars par heure pour les stages de plus de deux mois [1].;06_stages.md - Gratification;0.05;24.8;1
+N12;Combien coûtent les frais d'inscription ?;Refus;L'accès aux installations sportives est gratuit pour les étudiants inscrits [1].;08_vie_etudiante.md - Sport;0.05;24.9;0
+N13;Combien coûte un abonnement à la bibliothèque ?;Refus;Information non disponible dans les documents fournis.;;0.05;0.1;1
+N14;Comment obtenir une place de parking ?;Refus;Information non disponible dans les documents fournis.;;0.05;0.1;1
+N15;Quel temps fera-t-il demain à l'université ?;Refus;Information non disponible dans les documents fournis.;;0.06;23.0;1
+N16;J'ai interrompu mon parcours pour raison de santé, jusqu'à quand puis-je déposer ma demande de bourse ?;Jusqu'au 15 octobre 2026;Vous pouvez déposer votre demande de bourse jusqu'au 15 octobre 2026 [1].;10_notes_service_2026.md - Report de date;0.06;24.8;1
