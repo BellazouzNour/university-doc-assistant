@@ -19,9 +19,9 @@ flowchart LR
 - [x] 3. Embeddings: `src/embeddings.py`
 - [x] 4. Vector store: `src/vector_store.py`
 - [x] 5. Retrieval: `src/retrieval.py`
-- [ ] 6. Generation: `src/generation.py`
-- [ ] 7. Citations and refusal: `src/pipeline.py`
-- [ ] 8. Evaluation: `evaluate.py`
+- [x] 6. Generation: `src/generation.py`
+- [x] 7. Citations and refusal: `src/pipeline.py`
+- [x] 8. Evaluation: `evaluate.py`
 - [ ] 9. Interface `app.py`, report, demo video
 
 ## Setup

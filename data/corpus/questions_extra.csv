@@ -1,0 +1,17 @@
+question_id,question,reponse_attendue,source_attendue,section_attendue,type
+N01,jai raté la date d'inscription je fais quoi ?,Déposer une demande de dérogation avant le 30 septembre (force majeure ou maladie ou changement de situation familiale),DOC-002,Dérogation,familier
+N02,Sur quelle plateforme s'inscrit-on ?,Progres,DOC-002,Inscription administrative,standard
+N03,Pendant combien de jours puis-je garder un livre ?,21 jours,DOC-007,Emprunt,reformulation
+N04,cmb de fois on peut renouveler un livre ?,Deux fois sauf si réservé,DOC-007,Emprunt,familier
+N05,Le sport est-il payant pour les étudiants ?,Non gratuit pour les inscrits,DOC-008,Sport,reformulation
+N06,Je n'arrive plus à me connecter à mon compte et sous combien de temps ce sera réglé ?,Contacter le support ; 48 heures ouvrées,DOC-005,Perte d'accès,reformulation
+N07,Un mail de l'université me demande mon mot de passe est-ce normal ?,Non l'université ne le demande jamais,DOC-009,Phishing,reformulation
+N08,Mon relevé de revenus date de 18 mois est-il accepté ?,Non il doit dater de moins de 12 mois,DOC-004,Justificatif de revenu,reformulation
+N09,Quelles sont les conséquences du plagiat ?,Note de zéro ; procédure disciplinaire possible en cas de récidive,DOC-001,Article 5 — Plagiat,standard
+N10,Que dois-je faire si je remarque un incident de sécurité ?,Le signaler immédiatement au support informatique,DOC-009,Incident,standard
+N11,Le stage est-il rémunéré ?,Gratification minimale de 20 dinars par heure pour les stages de plus de deux mois,DOC-006,Gratification,reformulation
+N12,Combien coûtent les frais d'inscription ?,Refus,,,hors_sujet
+N13,Combien coûte un abonnement à la bibliothèque ?,Refus,,,hors_sujet
+N14,Comment obtenir une place de parking ?,Refus,,,hors_sujet
+N15,Quel temps fera-t-il demain à l'université ?,Refus,,,hors_sujet
+N16,"J'ai interrompu mon parcours pour raison de santé, jusqu'à quand puis-je déposer ma demande de bourse ?",Jusqu'au 15 octobre 2026,DOC-010,Report de date,reformulation

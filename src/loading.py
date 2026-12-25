@@ -51,9 +51,9 @@ def load_documents(corpus_dir: str) -> list[Document]:
     return documents
 
 
-def load_questions(corpus_dir: str) -> list[dict]:
+def load_questions(corpus_dir: str, filename: str = "questions_test.csv") -> list[dict]:
     """Read questions_test.csv, repairing rows wrapped in quotes."""
-    content = read_text(Path(corpus_dir) / "questions_test.csv")
+    content = read_text(Path(corpus_dir) / filename)
     rows = []
     for line in content.splitlines():
         line = line.rstrip(";")  # remove the trailing semicolon

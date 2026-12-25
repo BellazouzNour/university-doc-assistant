@@ -2,7 +2,7 @@
 from src.embeddings import embed_query
 from src.vector_store import COLLECTION_NAME, get_client
 
-TOP_K = 4
+TOP_K = 2
 
 
 def search(question: str, k: int = TOP_K) -> list[dict]:

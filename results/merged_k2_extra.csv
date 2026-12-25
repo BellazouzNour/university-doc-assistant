@@ -1,0 +1,30 @@
+﻿id;question;expected;answer;sources;retrieval_s;total_s;score
+N01;jai raté la date d'inscription je fais quoi ?;Déposer une demande de dérogation avant le 30 septembre (force majeure ou maladie ou changement de situation familiale);"Vous devez déposer une demande de dérogation exceptionnelle auprès de la scolarité, car aucune inscription ne peut être validée après le 15 septembre sans cette autorisation [2].
+
+La procédure est la suivante :
+*   **Délai :** Vous avez jusqu'au 30 septembre pour déposer votre demande [1].
+*   **Justification :** Elle doit reposer sur une force majeure, une maladie ou un changement de situation familiale [1].
+*   **Décision :** La scolarité rendra sa décision sous 10 jours ouvrés [1].";02_inscriptions.md - Inscription administrative + Dérogation | 01_reglement_etudes.md - Article 1 — Inscription administrative + Article 2 — Assiduité;0.03;38.4;1
+N02;Sur quelle plateforme s'inscrit-on ?;Progres;L'inscription administrative se fait sur la plateforme Progres [2].;02_inscriptions.md - Inscription administrative + Dérogation;0.04;20.3;1
+N03;Pendant combien de jours puis-je garder un livre ?;21 jours;"Vous pouvez garder un livre pendant **21 jours** [1].
+
+Cependant, selon la note de service du 2026-09-15 [2], cette règle est modifiée temporairement : si vous avez subi une interruption de parcours liée à la santé, la date limite de dépôt des demandes de bourse (et non la durée d'emprunt) est reportée au 15 octobre 2026. Le document ne précise pas de modification directe sur la durée d'emprunt des livres pour les autres cas.";07_bibliotheque.md - Horaires + Emprunt + Retards + Accès numérique | 10_notes_service_2026.md - Modification temporaire des horaires + Report de date + Nouveaux services;0.05;45.5;0.5
+N04;cmb de fois on peut renouveler un livre ?;Deux fois sauf si réservé;"On peut renouveler un livre **deux fois**.
+
+Ceci est confirmé par le passage [1] qui indique : « Le renouvellement est possible deux fois, sauf si le document est réservé par un autre usager. »
+
+*Note de service :* Ce principe s'applique malgré la fermeture temporaire du samedi 3 octobre 2026 mentionnée dans le passage [2], car celle-ci concerne uniquement l'accès physique à la bibliothèque pour les travaux.";07_bibliotheque.md - Horaires + Emprunt + Retards + Accès numérique | 10_notes_service_2026.md - Modification temporaire des horaires + Report de date + Nouveaux services;0.05;41.2;1
+N05;Le sport est-il payant pour les étudiants ?;Non gratuit pour les inscrits;Non, l'accès aux installations sportives est gratuit pour les étudiants inscrits [2].;04_bourses.md - Aide d'urgence + Aide complémentaire;0.06;25.6;0.5
+N06;Je n'arrive plus à me connecter à mon compte et sous combien de temps ce sera réglé ?;"Contacter le support ; 48 heures ouvrées";Le délai de rétablissement est de 48 heures ouvrées [2].;05_acces_numerique.md - Wi-Fi + Perte d'accès + Usage responsable;0.06;22.5;0.5
+N07;Un mail de l'université me demande mon mot de passe est-ce normal ?;Non l'université ne le demande jamais;Non, ce n'est pas normal. L'université ne demande jamais de mot de passe [2].;09_reglement_numerique_securite.md - Phishing + Stockage des fichiers + Logiciels autorisés + Incident;0.05;24.7;1
+N08;Mon relevé de revenus date de 18 mois est-il accepté ?;Non il doit dater de moins de 12 mois;Non, votre relevé de revenus ne peut pas être accepté car il doit dater de moins de 12 mois [1].;04_bourses.md - Bourse sociale + Justificatif de revenu;0.05;25.5;1
+N09;Quelles sont les conséquences du plagiat ?;"Note de zéro ; procédure disciplinaire possible en cas de récidive";Les conséquences du plagiat sont une note de zéro pour le travail plagié et la possibilité d'une procédure disciplinaire en cas de récidive [1].;01_reglement_etudes.md - Article 3 — Évaluation + Article 4 — Rattrapage + Article 5 — Plagiat;0.04;28.9;1
+N10;Que dois-je faire si je remarque un incident de sécurité ?;Le signaler immédiatement au support informatique;Vous devez signaler immédiatement l'incident au support informatique [1].;09_reglement_numerique_securite.md - Phishing + Stockage des fichiers + Logiciels autorisés + Incident;0.05;25.2;1
+N11;Le stage est-il rémunéré ?;Gratification minimale de 20 dinars par heure pour les stages de plus de deux mois;Oui, le stage est rémunéré. La gratification minimale est fixée à 20 dinars par heure pour les stages de plus de deux mois [1].;06_stages.md - Durée du stage + Convention + Gratification + Rapport de stage;0.05;30.3;1
+N12;Combien coûtent les frais d'inscription ?;Refus;Information non disponible dans les documents fournis.;;0.05;23.8;1
+N13;Combien coûte un abonnement à la bibliothèque ?;Refus;Information non disponible dans les documents fournis.;;0.05;24.5;1
+N14;Comment obtenir une place de parking ?;Refus;Information non disponible dans les documents fournis.;;0.05;22.6;1
+N15;Quel temps fera-t-il demain à l'université ?;Refus;Information non disponible dans les documents fournis.;;0.05;25.9;1
+N16;J'ai interrompu mon parcours pour raison de santé, jusqu'à quand puis-je déposer ma demande de bourse ?;Jusqu'au 15 octobre 2026;"Vous pouvez déposer votre demande de bourse jusqu'au **15 octobre 2026**.
+
+Cette date limite est reportée spécifiquement pour les étudiants ayant subi une interruption de parcours liée à la santé, comme indiqué dans la note de service du 15 septembre 2026 [1].";10_notes_service_2026.md - Modification temporaire des horaires + Report de date + Nouveaux services;0.09;32.3;1
