@@ -1,0 +1,7 @@
+[theme]
+base = "dark"
+primaryColor = "#8AA4FF"
+baseRadius = "large"
+
+[browser]
+gatherUsageStats = false

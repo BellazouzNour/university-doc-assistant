@@ -2,3 +2,5 @@ sentence-transformers
 chromadb>=1.5.9
 ollama
 rank_bm25
+streamlit
+pytest
