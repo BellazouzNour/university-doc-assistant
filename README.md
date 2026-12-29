@@ -13,7 +13,7 @@ flowchart LR
   A[Markdown documents + metadata] --> B[Chunking] --> C[E5 embeddings] --> D[(Chroma)]
   Q[Question] --> D --> S{Score >= 0.81?}
   S -- no --> R[Refusal]
-  S -- yes --> L[LLM] --> V{Valid citation?}
+  S -- yes --> L[LLM] --> V{Valid citation, numbers and dates supported?}
   V -- no --> R
   V -- yes --> O[Answer + sources + excerpts]
 ```
@@ -23,8 +23,9 @@ flowchart LR
 | Chunking | By section, merged into 300-800 characters |
 | Embeddings | `intfloat/multilingual-e5-small` (title + sections + text) |
 | Vector store | Chroma, cosine similarity |
-| Retrieved chunks | 2 |
+| Retrieved chunks | 3 |
 | LLM | `qwen3.5:4b` with Ollama, runs locally on CPU |
+| Checks on answers | Wrong citation numbers are fixed; numbers and dates must appear in the cited passages |
 
 ## Setup
 
@@ -37,7 +38,7 @@ pip install -r requirements.txt
 ollama pull qwen3.5:4b
 ```
 
-The first run also downloads the embedding model, so it needs an internet connection.
+The LLM needs several GB of free RAM. The first run also downloads the embedding model, so it needs an internet connection.
 
 ## Usage
 
@@ -68,6 +69,7 @@ python evaluate.py my_run_extra questions_extra.csv
 | `src/vector_store.py` | Chroma index |
 | `src/retrieval.py` | Search |
 | `src/generation.py` | Prompt and LLM call |
+| `src/citations.py` | Citation, number and date checks |
 | `src/pipeline.py` | Citations, refusal and timing |
 | `app.py` | Streamlit interface |
 | `evaluate.py` | Evaluation runs |
@@ -78,8 +80,19 @@ python evaluate.py my_run_extra questions_extra.csv
 
 ## Results
 
-31 questions: the 15 provided ones and 16 written during the project.
 Score per answer: 1 correct, 0.5 partial, 0 wrong. Each configuration was run once.
+
+**Blind test**: 34 questions written by the author without reusing the earlier lists,
+run on the frozen system (tag `v1-blind`).
+
+| Configuration | Score | Average time |
+|---|---|---|
+| Frozen system, k=2 (blind result) | **24/34 (71%)** | 30 s |
+| k=3, chosen after analysing the blind errors | 27.5/34 (81%) | 35 s |
+
+The second line is not a blind measure: the change was made by looking at these questions.
+
+**Development questions** (15 provided and 16 written during the project):
 
 | Configuration (cumulative changes) | Score | Average time |
 |---|---|---|
@@ -87,12 +100,16 @@ Score per answer: 1 correct, 0.5 partial, 0 wrong. Each configuration was run on
 | Merged chunks | 26.5/31 | 25-37 s |
 | Threshold 0.81 | 29/31 | ~36 s |
 | k=2 | 29/31 | ~24 s |
-| **Improved prompt (final)** | **30/31** | **~27 s** |
-| Final with `qwen3.5:2b` (rejected) | 27.5/31 | ~20 s |
+| Improved prompt | 30/31 | ~27 s |
+| Citation check | 30.5/31 | ~30 s |
+| **k=3 (final)** | **30.5/31** | **~29 s** |
+| `qwen3.5:2b` instead of `4b`, k=2 (rejected) | 27.5/31 | ~20 s |
 
-For comparison, the LLM alone scored 2.5/15 on the provided questions.
+On 5 harder two-part or unanswerable questions, the final system scored 4.5/5 (5/5 with k=2).
 
-Retrieval alone, on the 26 answerable questions:
+The LLM alone scored 2.5/15 on the provided questions.
+
+Retrieval alone, on the 26 answerable development questions:
 
 | Method | Hit@1 | Hit@2 |
 |---|---|---|
@@ -103,9 +120,10 @@ Retrieval alone, on the 26 answerable questions:
 
 ## Limitations
 
-- Vague or two-part questions can produce confused or incomplete answers, or an answer
-  where it should have refused (for example, the dates of the academic year).
-- The citation check verifies that a source is cited, not that it supports the answer.
-- The threshold and prompt were tuned on the test questions, so the score is optimistic.
+- Vague or two-part questions can produce incomplete answers, wrong refusals, or an answer
+  where it should have refused (for example, where to find one's semester average).
+- The checks cannot detect an unsupported statement without numbers, or a correct number
+  applied to the wrong subject.
+- The threshold, the prompt and k were tuned on test questions.
 - No conversation memory: each question is handled on its own.
 - Response time is high without a GPU.
