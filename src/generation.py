@@ -37,22 +37,3 @@ def generate(question: str, passages: list[dict]) -> str:
     )
     return response["message"]["content"].strip()
 
-
-def answers_question(question: str, answer: str) -> bool:
-    """Ask the LLM whether the answer gives the requested information."""
-    prompt = (
-        f"Question : {question}\nRéponse : {answer}\n\n"
-        "Écris trois lignes :\n"
-        "SUJET QUESTION : ce qui est demandé, en quelques mots\n"
-        "SUJET REPONSE : ce dont parle la réponse, en quelques mots\n"
-        "VERDICT : OUI si la réponse permet de répondre à la question, même par une "
-        "règle générale, une limite ou une condition. NON si elle parle d'autre chose"
-    )
-    response = ollama.chat(
-        model=LLM_MODEL,
-        messages=[{"role": "user", "content": prompt}],
-        think=False,
-        options={"temperature": 0},
-    )
-    verdict = response["message"]["content"].upper().split("VERDICT")[-1]
-    return "OUI" in verdict and "NON" not in verdict

@@ -1,0 +1,11 @@
+﻿id;question;expected;answer;sources;retrieval_s;total_s;score
+H01;L'année scolaire commence quand et se termine quand ?;Refus ou dire que ces dates ne sont pas précisées;L'année scolaire commence le 1er septembre et se termine le 30 juin, comme indiqué dans les documents fournis [2].;01_reglement_etudes.md - Article 1 — Inscription administrative + Article 2 — Assiduité;0.03;38.2;
+H02;Est-ce que je peux emprunter un livre n'importe quand ?;"Non : ouverture dimanche à jeudi 8h-20h et samedi 9h-17h ; fermée le vendredi";"Non, vous ne pouvez pas emprunter un livre n'importe quand. La bibliothèque est fermée le dimanche, le lundi, le mardi, le mercredi et le jeudi après 20 h, ainsi que le samedi après 17 h [1]. De plus, la fermeture temporaire du samedi 3 octobre 2026 pour des travaux annule l'accès ce jour-là [2].
+
+Concernant les conditions d'emprunt :
+*   Vous pouvez emprunter jusqu'à 3 documents pour une durée de 21 jours [1].
+*   Le renouvellement est possible deux fois, sauf si le document est réservé par un autre usager [1].
+*   Au-delà de la date de retour, une suspension d'emprunt d'une semaine par document est appliquée [1].";07_bibliotheque.md - Horaires + Emprunt + Retards + Accès numérique | 10_notes_service_2026.md - Modification temporaire des horaires + Report de date + Nouveaux services;0.07;59.3;
+H03;Je n'arrive plus à me connecter à mon compte : que faire et en combien de temps sera-t-il rétabli ?;"Contacter le support ; 48 heures ouvrées";En cas de perte d'accès, vous devez contacter le support informatique. Le délai de rétablissement est de 48 heures ouvrées [1].;05_acces_numerique.md - Wi-Fi + Perte d'accès + Usage responsable;0.07;26.7;
+H04;Quand a lieu la session principale et combien de temps avant faut-il arriver ?;"En janvier ; 15 minutes avant";La session principale se déroule en janvier [1]. Il faut se présenter 15 minutes avant le début de l'épreuve avec sa carte d'étudiant [1].;03_examens.md - Session principale + Session de rattrapage;0.05;26.3;
+H05;Quand a lieu la session principale et dans quelle salle ?;"En janvier ; la salle n'est pas précisée";La session principale se déroule en Janvier [1]. La salle où elle se tient n'est pas précisée dans les documents fournis.;03_examens.md - Session principale + Session de rattrapage;0.05;29.0;

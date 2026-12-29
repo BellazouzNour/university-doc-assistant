@@ -4,6 +4,7 @@ import time
 
 from src.generation import REFUSAL, generate
 from src.retrieval import search
+from src.citations import fix_citations, unsupported_values
 
 MIN_SCORE = 0.81  # only rejects obvious off-topic; the LLM handles the rest
 
@@ -15,14 +16,16 @@ def answer(question: str) -> dict:
 
     text, sources = REFUSAL, []
     if passages and passages[0]["score"] >= MIN_SCORE:
-        reply = generate(question, passages)
+        reply = fix_citations(generate(question, passages), passages)
         cited = {int(n) for g in re.findall(r"\[([\d,\s]+)\]", reply) for n in re.findall(r"\d+", g)}
         found = [
             {"number": i, "file": p["metadata"]["filename"],
              "section": p["metadata"]["section"], "excerpt": p["text"]}
             for i, p in enumerate(passages, 1) if i in cited
         ]
-        if found and "information non disponible" not in reply.lower():
+        used = [p for i, p in enumerate(passages, 1) if i in cited]
+        refused = "information non disponible" in reply.lower()
+        if found and not refused and not unsupported_values(reply, used, question):
             text, sources = reply, found
 
     return {

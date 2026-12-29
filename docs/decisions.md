@@ -15,3 +15,6 @@ To complete at every step (helps for the report).
 | Prompt | Complete answers, notes only if relevant | First prompt | 30/31 vs 29/31 |
 | Retrieval method | Dense, e5-small | BM25, hybrid (RRF), bge-m3 | Hit@2 26/26, against 22, 25 and 25 |
 | LLM size | qwen3.5:4b | qwen3.5:2b | 2b about 7 s faster but 27.5/31 vs 30/31 |
+| Citation numbers | Checked and fixed by code | Trust the LLM | Fixes a wrong source (N05) |
+| Numbers and dates | Must appear in the cited passages | Trust the LLM | An end date of the academic year was invented |
+| Prompt rule 6 (two-part questions) | Rejected | | 3.5/5 vs 4/5 and slower |
