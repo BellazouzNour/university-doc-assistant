@@ -1,0 +1,35 @@
+question_id,question,reponse_attendue
+B01,jusqu'a quand j'ai le droit de m'inscrire ?,"Jusqu'au 15 septembre ; au-delà, dérogation (demande jusqu'au 30 septembre)"
+B02,comment calculer la moyenne des modules ?,Évaluation continue 40 % et examen final 60 %
+B03,est ce que je peux m'absenter comme je veux dans certains modules ou est ce que la presence est obligatoire ?,Présence obligatoire aux TD ; trois absences non justifiées entraînent l'exclusion du module
+B04,nous somme le 18septembre que puis je faire si je ne me suis pas encore inscrite ?,"Demander une dérogation avant le 30 septembre (force majeure, maladie ou changement de situation familiale) ; réponse sous 10 jours ouvrés"
+B05,"j'ai 4 absences, 3justifiees et 1 non, est ce que je serai exclu du module ?",Non : l'exclusion vient de trois absences non justifiées
+B06,quand ont lieu les examens de rattrapages ?,En février
+B07,si je n'ai pas ma moyenne dans un ou plusieurs modules est ce que je rentre automatiquement en rattrapage ou non ?,Une moyenne inférieure à 10/20 permet de se présenter au rattrapage ; le caractère automatique n'est pas précisé
+B08,y a t il des casqui me font faire exclure d'un module ou obtenir 0 ? si oui lesquels ?,Exclusion : trois absences non justifiées. Zéro : absence non justifiée à un examen ; plagiat
+B09,quand ont lieu les examens de session normale et quand ont lieu les rattrapages ?,"Session principale en janvier, rattrapage en février"
+B10,si je ne peux pas etre presente a un examen quelle sera ma sonctions ?,Justifiée par certificat médical : épreuve de remplacement ; non justifiée : note de zéro
+B11,ou puis je trouver ma moyenne semestrielle ?,Information non disponible (refus attendu)
+B12,quelles sont les conditions pour beneficier d'une aide sociale ?,"Bourse sociale : revenu familial <= 25 000 dinars, moyenne >= 12/20, assiduité >= 16/20 ; autres aides : urgence, complémentaire"
+B13,quelle est la procedure pour beneficier d'une aide sociale ?,Dossier avec justificatif de revenu de moins de 12 mois ; aide d'urgence : demande au service social
+B14,est ce que toute les aides sociales sont egaux ou y a t il des degres celon les cas des personnes ?,"Non : bourse sociale, aide d'urgence et aide complémentaire, chacune avec ses conditions"
+B15,y a t il une biblioteque universitaire dans la fac ?,Oui
+B16,quels clubs y a t il dans la fac ?,Information non disponible (refus attendu)
+B17,de quelle heure a quelle heure la biblioteque est ouverte ? et est ce tous les jours de semaines ou non ?,"Dimanche à jeudi 8h-20h, samedi 9h-17h ; fermée le vendredi"
+B18,puis je emprunter des livres sans conditions ? si oui quel est le nombre maximal et y a t il un delais pour les rendre ?,"3 documents maximum, 21 jours, renouvelable deux fois sauf réservation"
+B19,y a t il une plateforme numerique pour acceder aux livres de la biblioteque ?,"Oui : ressources électroniques avec le compte étudiant, hors campus via VPN"
+B20,"j'ai du retard a rendre le livre que j'ai empruntee, que dois je faire ? et aurais je une sonction ?",Suspension d'emprunt d'une semaine par document
+B21,y a t il du wifi disponible dans la fac ? si oui ou ?,"Oui, réseau Université-X dans tous les bâtiments, trois appareils maximum"
+B22,dois je creer un compte etudiant ? si oui comment ?,"Non, le compte est fourni lors de l'inscription administrative"
+B23,"j'ai perdu le mot de passe de mon compte, que dois je faire ?",Contacter le support informatique ; 48 heures ouvrées
+B24,quelles annees sont concernee par les stages ?,Licence et master (les années précises ne sont pas indiquées)
+B25,combien dure un stage au minimum et au maximum ?,Minimum 12 semaines en licence et 16 en master ; maximum non précisé
+B26,comment obtenir la carte chifa ?,Information non disponible (refus attendu)
+B27,quels sont les conditions pour faire un stage ?,"Convention signée par l'étudiant, l'entreprise et l'université avant le début"
+B28,puis je faire un stage en dehors de ceux des licence et master ?,Information non disponible (refus attendu)
+B29,quel est le delais limite pour deposer les les rapport de stage et ou et comment faire ?,"Au plus tard 15 jours après la fin du stage, puis soutenance dans le mois ; lieu et modalités non précisés"
+B30,quels sont les regles de securitee que je dois suivre pour ne pas avoir de problemes ?,"Ne jamais communiquer son mot de passe ni partager son compte, stocker dans l'espace numérique, logiciels du catalogue, signaler tout incident"
+B31,en tant qu'etudiant de quoi je beneficie ?,"Question vague : services cités par les documents (compte numérique, sport, santé, restaurant, logement, bibliothèque, aides)"
+B32,est ce que je dois chercher un logement moi meme ou il y a un moyen de s'inscrire pur avoir une chambre en residance universitaire ?,Le service logement aide à la recherche ; attribution non garantie ; résidence universitaire non mentionnée
+B33,puis je aller au restaurant et a la salle de sport gratuitement sans conditions ?,"Restaurant payant (20 dinars) ; sport gratuit pour les inscrits, inscription préalable pour les cours collectifs"
+B34,les repas au restaurant uiversitaire sont il toujours les memes suivant les jour ou ce n'est pas fixe ?,Information non disponible (refus attendu)
